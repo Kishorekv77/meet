@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+.env.production
+config.env
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# SSL Certificates (local only)
+ssl/
+*.pem
+*.key
+*.crt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Firebase service account (use env vars instead)
+*serviceAccountKey.json
+firebase-adminsdk*.json
+
+# Test files
+test.js
+test2.js
+
+# Build outputs
+dist/
+build/
+
+# Temporary files
+tmp/
+temp/
